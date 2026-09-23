@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { BASE, api, tokens } from './lib/api.js';
 import { waCliente } from './lib/config.js';
 import './Admin.css';
@@ -127,6 +128,7 @@ export default function Admin() {
             <a className="admin-voltar" href="/">← voltar ao site</a>
           </form>
         </div>
+        <Analytics />
     </div>
   );
 }
@@ -633,6 +635,7 @@ function EditarLanding({ token }) {
           </div>
         </div>
       )}
+      <Analytics />
     </div>
   );
 }
