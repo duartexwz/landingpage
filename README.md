@@ -158,6 +158,6 @@ configuradas; sem elas, cai para Vercel Blob e depois disco local.
 | Foto de perfil quebrada | Defina a foto pelo painel (o fallback agora vai embutido no build) |
 | 401 no painel | Token expirado — o front tenta refresh; se persistir, faça login de novo |
 | Erro de CHECK no banco antigo | Rode `migrate.py --migrations` (006 alinha tipos e faixas) |
-| Página dá 404 na Vercel sem logs | O request nem chegou ao deploy: confira Root Directory (`./`), Framework Preset (`Other`) e Production Branch (`master`) nas Settings; redeploy limpo se o deploy for anterior aos rewrites |
+| Página dá 404 na Vercel sem logs | O request nem chegou ao deploy: confira Root Directory (`./`), Framework Preset (`Other`) e Production Branch (`main`) nas Settings; redeploy limpo se o deploy for anterior aos rewrites |
 
 © 2026 mayckon.dev — Todos os direitos reservados.

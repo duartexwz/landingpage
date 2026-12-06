@@ -1,24 +1,47 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
-    "app": {
-      "root": ".",
-      "framework": "fastapi"
-    },
-    "back": {
-      "root": "back",
-      "framework": "fastapi"
-    },
     "front": {
       "root": "front",
       "framework": "vite"
+    },
+    "back": {
+      "root": "back",
+      "framework": "fastapi",
+      "entrypoint": "api.app:app"
     }
   },
   "rewrites": [
     {
+      "source": "/api/:path*",
+      "destination": {
+        "service": "back"
+      }
+    },
+    {
+      "source": "/uploads/:path*",
+      "destination": {
+        "service": "back"
+      }
+    },
+    {
+      "source": "/admin",
+      "destination": {
+        "service": "front",
+        "path": "/index.html"
+      }
+    },
+    {
+      "source": "/admin/:path*",
+      "destination": {
+        "service": "front",
+        "path": "/index.html"
+      }
+    },
+    {
       "source": "/(.*)",
       "destination": {
-        "service": "app"
+        "service": "front"
       }
     }
   ]
