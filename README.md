@@ -161,3 +161,6 @@ configuradas; sem elas, cai para Vercel Blob e depois disco local.
 | Página dá 404 na Vercel sem logs | O request nem chegou ao deploy: confira Root Directory (`./`), Framework Preset (`Other`) e Production Branch (`main`) nas Settings; redeploy limpo se o deploy for anterior aos rewrites |
 
 © 2026 mayckon.dev — Todos os direitos reservados.
+
+- **Site Oficial do Desenvolvedor:** [Mayckon Dev](https://mayckondev.vercel.app)
+
