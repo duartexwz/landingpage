@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import { api } from './lib/api.js'
 import { waLink } from './lib/config.js'
 import './App.css'
@@ -507,6 +508,7 @@ export default function App(){
           </div>
         </div>
       )}
+      <Analytics />
     </>
   )
 }
